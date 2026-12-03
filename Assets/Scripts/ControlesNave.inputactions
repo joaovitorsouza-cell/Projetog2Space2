@@ -1,0 +1,31 @@
+{
+    "version": 1,
+    "name": "ControlesNave",
+    "maps": [
+        {
+            "name": "nave",
+            "id": "3f1d6c1e-0a01-4b6a-9a10-000000000001",
+            "actions": [
+                { "name": "movimento", "type": "Value", "id": "3f1d6c1e-0a01-4b6a-9a10-000000000002", "expectedControlType": "Vector2", "processors": "", "interactions": "", "initialStateCheck": true },
+                { "name": "atirar", "type": "Button", "id": "3f1d6c1e-0a01-4b6a-9a10-000000000003", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "teleportar", "type": "Button", "id": "3f1d6c1e-0a01-4b6a-9a10-000000000004", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false }
+            ],
+            "bindings": [
+                { "name": "WASD", "id": "3f1d6c1e-0a01-4b6a-9a10-000000000010", "path": "2DVector", "interactions": "", "processors": "", "groups": "", "action": "movimento", "isComposite": true, "isPartOfComposite": false },
+                { "name": "up", "id": "3f1d6c1e-0a01-4b6a-9a10-000000000011", "path": "<Keyboard>/w", "interactions": "", "processors": "", "groups": "", "action": "movimento", "isComposite": false, "isPartOfComposite": true },
+                { "name": "down", "id": "3f1d6c1e-0a01-4b6a-9a10-000000000012", "path": "<Keyboard>/s", "interactions": "", "processors": "", "groups": "", "action": "movimento", "isComposite": false, "isPartOfComposite": true },
+                { "name": "left", "id": "3f1d6c1e-0a01-4b6a-9a10-000000000013", "path": "<Keyboard>/a", "interactions": "", "processors": "", "groups": "", "action": "movimento", "isComposite": false, "isPartOfComposite": true },
+                { "name": "right", "id": "3f1d6c1e-0a01-4b6a-9a10-000000000014", "path": "<Keyboard>/d", "interactions": "", "processors": "", "groups": "", "action": "movimento", "isComposite": false, "isPartOfComposite": true },
+                { "name": "Setas", "id": "3f1d6c1e-0a01-4b6a-9a10-000000000020", "path": "2DVector", "interactions": "", "processors": "", "groups": "", "action": "movimento", "isComposite": true, "isPartOfComposite": false },
+                { "name": "up", "id": "3f1d6c1e-0a01-4b6a-9a10-000000000021", "path": "<Keyboard>/upArrow", "interactions": "", "processors": "", "groups": "", "action": "movimento", "isComposite": false, "isPartOfComposite": true },
+                { "name": "down", "id": "3f1d6c1e-0a01-4b6a-9a10-000000000022", "path": "<Keyboard>/downArrow", "interactions": "", "processors": "", "groups": "", "action": "movimento", "isComposite": false, "isPartOfComposite": true },
+                { "name": "left", "id": "3f1d6c1e-0a01-4b6a-9a10-000000000023", "path": "<Keyboard>/leftArrow", "interactions": "", "processors": "", "groups": "", "action": "movimento", "isComposite": false, "isPartOfComposite": true },
+                { "name": "right", "id": "3f1d6c1e-0a01-4b6a-9a10-000000000024", "path": "<Keyboard>/rightArrow", "interactions": "", "processors": "", "groups": "", "action": "movimento", "isComposite": false, "isPartOfComposite": true },
+                { "name": "", "id": "3f1d6c1e-0a01-4b6a-9a10-000000000030", "path": "<Keyboard>/space", "interactions": "", "processors": "", "groups": "", "action": "atirar", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "3f1d6c1e-0a01-4b6a-9a10-000000000031", "path": "<Keyboard>/leftShift", "interactions": "", "processors": "", "groups": "", "action": "teleportar", "isComposite": false, "isPartOfComposite": false },
+                { "name": "", "id": "3f1d6c1e-0a01-4b6a-9a10-000000000032", "path": "<Keyboard>/rightShift", "interactions": "", "processors": "", "groups": "", "action": "teleportar", "isComposite": false, "isPartOfComposite": false }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
